@@ -1,0 +1,248 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(12px);
+  z-index: 3000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.modal {
+  width: 100%;
+  max-width: 500px;
+  background: rgba(15, 23, 42, 0.9) !important;
+  border: 1px solid rgba(5, 206, 250, 0.3);
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 0 50px rgba(5, 206, 250, 0.15);
+}
+
+.header {
+  padding: 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.mainIcon {
+  color: var(--secondary);
+  background: rgba(5, 206, 250, 0.1);
+  padding: 0.6rem;
+  border-radius: 14px;
+  width: 44px;
+  height: 44px;
+}
+
+.header h3 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.header p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.closeBtn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.body {
+  padding: 2.5rem 2rem;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.body::-webkit-scrollbar {
+  width: 4px;
+}
+
+.body::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.body::-webkit-scrollbar-thumb {
+  background: rgba(5, 206, 250, 0.3);
+  border-radius: 10px;
+}
+
+.scanningView {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2rem;
+}
+
+.scanAnimation {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scanIcon {
+  color: var(--secondary);
+  opacity: 0.5;
+}
+
+.scannerLine {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--secondary);
+  box-shadow: 0 0 15px var(--secondary);
+  animation: scan 2s infinite ease-in-out;
+  z-index: 2;
+}
+
+@keyframes scan {
+  0%, 100% { top: 0; }
+  50% { top: 100%; }
+}
+
+.loadingDots {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.resultsView {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.scoreHeader {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  background: rgba(5, 206, 250, 0.05);
+  padding: 1.5rem;
+  border-radius: 20px;
+  border: 1px solid rgba(5, 206, 250, 0.1);
+}
+
+.scoreCircle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 4px solid var(--secondary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 20px rgba(5, 206, 250, 0.2);
+}
+
+.scoreValue {
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.scoreLabel {
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  opacity: 0.7;
+}
+
+.scoreText h4 {
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+  color: white;
+}
+
+.scoreText p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.auditList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.auditItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.itemIcon {
+  color: var(--secondary);
+}
+
+.itemInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.itemLabel {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.itemStatus {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.passIcon {
+  color: #10b981;
+}
+
+.securityTip {
+  display: flex;
+  gap: 1rem;
+  background: rgba(245, 158, 11, 0.05);
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(245, 158, 11, 0.1);
+}
+
+.securityTip svg {
+  color: #f59e0b;
+  flex-shrink: 0;
+}
+
+.securityTip p {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.footer {
+  padding: 1.5rem 2rem;
+}

@@ -1,0 +1,186 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(8px);
+  z-index: 2500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.modal {
+  width: 100%;
+  max-width: 500px;
+  background: rgba(15, 23, 42, 0.95) !important;
+  border: 1px solid var(--card-border);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.header {
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.icon {
+  color: var(--secondary);
+  background: rgba(5, 206, 250, 0.1);
+  padding: 0.5rem;
+  border-radius: 12px;
+  width: 40px;
+  height: 40px;
+}
+
+.header h3 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.header p {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.closeBtn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.closeBtn:hover {
+  color: white;
+}
+
+.body {
+  padding: 2rem;
+}
+
+.trackingTimeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.step {
+  display: flex;
+  gap: 1.5rem;
+  position: relative;
+  opacity: 0.4;
+  transition: opacity 0.3s;
+}
+
+.completed {
+  opacity: 1;
+}
+
+.stepIndicator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 20px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: var(--card-border);
+  border-radius: 50%;
+}
+
+.line {
+  flex: 1;
+  width: 2px;
+  background: var(--card-border);
+  margin: 4px 0;
+  min-height: 20px;
+}
+
+.completed .dot, .completed .line {
+  background: var(--secondary);
+}
+
+.completed svg {
+  color: var(--secondary);
+}
+
+.stepContent h4 {
+  font-size: 0.95rem;
+  margin: 0;
+  margin-bottom: 0.25rem;
+}
+
+.stepContent span {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.deliveryMap {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.mapPlaceholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.mapPin {
+  color: #ef4444;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.mapPulse {
+  width: 40px;
+  height: 8px;
+  background: rgba(239, 68, 68, 0.2);
+  border-radius: 50%;
+  filter: blur(2px);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 0.5; }
+  50% { transform: scale(1.5); opacity: 0.2; }
+}
+
+.footer {
+  padding: 1.5rem 2rem;
+  background: rgba(255, 255, 255, 0.02);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.carrierInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}

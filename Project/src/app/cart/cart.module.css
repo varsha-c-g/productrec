@@ -1,0 +1,238 @@
+.emptyCart {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 2rem;
+  background-color: var(--card-bg);
+  border: 1px dashed var(--card-border);
+  border-radius: 16px;
+  text-align: center;
+}
+
+.emptyIcon {
+  color: var(--card-border);
+  margin-bottom: 1.5rem;
+}
+
+.emptyCart h2 {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.emptyCart p {
+  color: var(--text-muted);
+}
+
+.cartLayout {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+@media (min-width: 992px) {
+  .cartLayout {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+.cartItems {
+  flex: 1;
+}
+
+.tableHeader {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .tableHeader {
+    display: flex;
+    padding: 1rem;
+    border-bottom: 1px solid var(--card-border);
+    color: var(--text-muted);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+}
+
+.cartRow {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 1rem;
+  border-bottom: 1px solid var(--card-border);
+  gap: 1rem;
+  background-color: rgba(30, 41, 59, 0.3);
+}
+
+@media (min-width: 768px) {
+  .cartRow {
+    flex-direction: row;
+    align-items: center;
+    background-color: transparent;
+  }
+}
+
+.colProduct {
+  flex: 2;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.productImage {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid var(--card-border);
+}
+
+.productDetails {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand {
+  font-size: 0.75rem;
+  color: var(--primary);
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.productName {
+  font-weight: 500;
+  color: var(--foreground);
+  transition: color 0.2s;
+}
+
+.productName:hover {
+  color: var(--primary);
+}
+
+.colPrice {
+  flex: 1;
+  font-weight: 500;
+}
+
+.colQuantity {
+  flex: 1;
+}
+
+.quantitySelector {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  background-color: rgba(15, 23, 42, 0.6);
+  overflow: hidden;
+}
+
+.quantitySelector button {
+  background: transparent;
+  border: none;
+  color: var(--foreground);
+  width: 32px;
+  height: 36px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.quantitySelector button:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.quantitySelector span {
+  width: 32px;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+.colTotal {
+  flex: 1;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.colAction {
+  width: 40px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.removeBtn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color 0.2s;
+  padding: 0.5rem;
+}
+
+.removeBtn:hover {
+  color: #ef4444;
+}
+
+.cartActions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+
+.cartSummary {
+  width: 100%;
+}
+
+@media (min-width: 992px) {
+  .cartSummary {
+    width: 350px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 6rem;
+  }
+}
+
+.summaryCard {
+  padding: 1.5rem;
+}
+
+.summaryCard h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+  font-family: var(--font-heading);
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.summaryDivider {
+  height: 1px;
+  background-color: var(--card-border);
+  margin: 1.5rem 0;
+}
+
+.summaryTotal {
+  color: var(--foreground);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.checkoutBtn {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.secureCheckout {
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
